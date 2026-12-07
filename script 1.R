@@ -4,7 +4,8 @@
 
 library(mgcv)
 
+#loading the data
 dat <- mtcars
 
-gam(formula = disp~mpg, data = mtcars)
-
+model_disp_mpg <- gam(formula = disp~mpg, data = mtcars)
+summary(model_disp_mpg)
